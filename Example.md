@@ -1,1 +1,1 @@
-Hier gehts zur [Home] page
+Hier gehts zur [Home](home) page
